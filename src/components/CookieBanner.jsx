@@ -42,9 +42,10 @@ export default function CookieBanner() {
     <div className="cookie-banner-container">
       <div className="cookie-banner-content">
         <p className="cookie-banner-text">
-          Utilizamos cookies propias y de terceros para analizar de forma anónima el tráfico de nuestra web y ofrecerte una mejor experiencia. 
-          Al hacer clic en "Aceptar todo", consientes el uso de todas las cookies. También puedes elegir "Rechazar" si así lo deseas. 
-          Más información en nuestra <a href="/politica-cookies.html" className="cookie-banner-link">Política de Cookies</a>.
+          Utilizamos cookies propias y de terceros (Google Analytics y Google Tag Manager) para analizar el tráfico de nuestra web, medir campañas y ofrecerte una mejor experiencia. 
+          Al hacer clic en "Aceptar todo", consientes su uso conforme a nuestra{' '}
+          <a href="/politica-cookies.html" className="cookie-banner-link">Política de Cookies</a>. También puedes pulsar "Rechazar" o consultar{' '}
+          <a href="https://policies.google.com/technologies/partner-sites?hl=es" target="_blank" rel="noopener noreferrer" className="cookie-banner-link">cómo trata Google los datos</a>.
         </p>
         <div className="cookie-banner-actions">
           <button onClick={handleReject} className="cookie-btn btn-reject">
