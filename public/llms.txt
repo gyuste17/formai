@@ -1,0 +1,27 @@
+# FormAI — Formación Bonificada en IA y Digitalización para Empresas
+
+> Formación práctica in-company (online en directo o presencial en toda España) en Inteligencia Artificial, automatización y análisis de datos, 100% bonificable a través de FUNDAE (Ley 30/2015). Proyecto liderado por Guillermo Yuste con gestión y tramitación oficial ante la Administración Pública a través de entidad organizadora e impartidora acreditada (Full Equipe S.L.).
+
+## Contacto y Recursos
+- Web oficial: https://formai.es/
+- Email: hola@formai.es
+- Teléfono: +34 609 26 94 80
+- Catálogo 2026 (PDF): https://formai.es/catalogo-formai-2026.pdf
+- Simulador gratuito de crédito FUNDAE y guía EU AI Act (Art. 4): https://formai.es/
+
+## Catálogo de Cursos In-Company (100% Bonificables FUNDAE)
+1. **Excel para Empresas** (20h | Todos los niveles | ES/EN): Fórmulas avanzadas, tablas dinámicas, Power Query y nociones de macros aplicadas a negocio.
+2. **Power BI Profesional** (25h | Iniciación a Intermedio | ES/EN): Conexión de fuentes, modelado en estrella, DAX y cuadros de mando interactivos.
+3. **ChatGPT e Inteligencia Artificial** (12h | Todos los niveles | ES): Ingeniería de prompts, GPTs personalizados, Advanced Data Analysis y productividad laboral.
+4. **Copilot 365** (15h | Iniciación a Intermedio | ES): Integración práctica de Microsoft Copilot en Outlook, Teams, Word, Excel y PowerPoint.
+5. **Power Automate** (16h | Iniciación a Intermedio | ES): Flujos automáticos en la nube conectando Outlook, Teams, SharePoint, OneDrive y Forms.
+6. **Looker Studio (Google Data Studio)** (16h | Iniciación a Intermedio | ES/EN): Dashboards conectados a Google Sheets, GA4, Google Ads y BigQuery.
+7. **Google Workspace Eficiente** (12h | Todos los niveles | ES): Colaboración en Sheets, Docs, Drive y productividad con Google Gemini integrado.
+8. **Tableau Avanzado para Empresas** (24h | Iniciación a Avanzado | ES): Tableau Desktop, Tableau Prep, expresiones LOD y storytelling visual.
+
+## Preguntas Frecuentes
+- **Bonificación FUNDAE**: Los cursos son bonificables hasta el 100% mediante el crédito anual de Formación Programada para Empresas (Ley 30/2015), sin coste adicional si la empresa dispone de crédito suficiente.
+- **Cálculo de crédito**: FormAI analiza gratuitamente el crédito FUNDAE disponible de tu empresa y ofrece un simulador online en https://formai.es/.
+- **Modalidades**: Formación in-company adaptada a la casuística real de cada empresa, en formato online en directo (aula virtual) o presencial en toda España.
+- **Cumplimiento EU AI Act (Art. 4)**: Los programas de ChatGPT, Copilot 365 y alfabetización en IA ayudan a acreditar la capacitación obligatoria del personal exigida por el Reglamento Europeo de Inteligencia Artificial.
+- **Gestión administrativa**: Incluimos la tramitación integral ante FUNDAE a través de entidad organizadora e impartidora acreditada (Full Equipe S.L.).
