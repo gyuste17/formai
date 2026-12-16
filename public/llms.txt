@@ -13,11 +13,17 @@
 1. **Excel para Empresas** (20h | Todos los niveles | ES/EN): Fórmulas avanzadas, tablas dinámicas, Power Query y nociones de macros aplicadas a negocio.
 2. **Power BI Profesional** (25h | Iniciación a Intermedio | ES/EN): Conexión de fuentes, modelado en estrella, DAX y cuadros de mando interactivos.
 3. **ChatGPT e Inteligencia Artificial** (12h | Todos los niveles | ES): Ingeniería de prompts, GPTs personalizados, Advanced Data Analysis y productividad laboral.
-4. **Copilot 365** (15h | Iniciación a Intermedio | ES): Integración práctica de Microsoft Copilot en Outlook, Teams, Word, Excel y PowerPoint.
+4. **Copilot 365** (15h | Iniciación a Intermedio | ES): https://formai.es/cursos/curso-copilot-365/ — Integración práctica de Microsoft Copilot en Outlook, Teams, Word, Excel y PowerPoint.
 5. **Power Automate** (16h | Iniciación a Intermedio | ES): Flujos automáticos en la nube conectando Outlook, Teams, SharePoint, OneDrive y Forms.
 6. **Looker Studio (Google Data Studio)** (16h | Iniciación a Intermedio | ES/EN): Dashboards conectados a Google Sheets, GA4, Google Ads y BigQuery.
-7. **Google Workspace Eficiente** (12h | Todos los niveles | ES): Colaboración en Sheets, Docs, Drive y productividad con Google Gemini integrado.
+7. **Gemini para Google Workspace** (12h | Todos los niveles | ES): https://formai.es/cursos/curso-gemini-google-workspace/ — Uso práctico de Gemini en Gmail, Docs, Sheets, Slides, Meet y Drive.
 8. **Tableau Avanzado para Empresas** (24h | Iniciación a Avanzado | ES): Tableau Desktop, Tableau Prep, expresiones LOD y storytelling visual.
+9. **Google Apps Script** (https://formai.es/cursos/curso-google-apps-script/): Automatización de Google Workspace con Apps Script.
+10. **IA Agéntica para Equipos** (https://formai.es/cursos/curso-ia-agentica/): Agentes y automatización con IA aplicada a procesos corporativos.
+11. **Claude (Anthropic) para Empresas** (https://formai.es/cursos/curso-claude-empresas/): Uso avanzado de Claude en redacción, análisis y flujos empresariales.
+12. **Antigravity IA** (https://formai.es/cursos/curso-antigravity-ia/): Programar y automatizar con agentes de IA.
+
+Índice completo de landings de cursos: https://formai.es/cursos/
 
 ## Preguntas Frecuentes
 - **Bonificación FUNDAE**: Los cursos son bonificables hasta el 100% mediante el crédito anual de Formación Programada para Empresas (Ley 30/2015), sin coste adicional si la empresa dispone de crédito suficiente.
