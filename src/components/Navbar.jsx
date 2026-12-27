@@ -141,7 +141,7 @@ export default function Navbar({ theme, toggleTheme, onOpenCatalogModal, isBlogA
             <span>Test Madurez</span>
           </a>
           <a 
-            href="#blog" 
+            href="/blog/" 
             className="nav-link" 
             style={{ 
               display: 'inline-flex', 
@@ -300,7 +300,7 @@ export default function Navbar({ theme, toggleTheme, onOpenCatalogModal, isBlogA
             </div>
             <span style={{ fontSize: '0.75rem', backgroundColor: 'var(--accent-primary-light)', color: 'var(--accent-primary)', padding: '2px 8px', borderRadius: '10px', fontWeight: '800' }}>Nuevo</span>
           </a>
-          <a href="#blog" onClick={() => setIsOpen(false)} style={{ fontWeight: '600', color: 'var(--accent-primary)', display: 'flex', alignItems: 'center', gap: '8px' }}>
+          <a href="/blog/" onClick={() => setIsOpen(false)} style={{ fontWeight: '600', color: 'var(--accent-primary)', display: 'flex', alignItems: 'center', gap: '8px' }}>
             <BookOpen size={16} />
             <span>Blog & Guías FUNDAE</span>
           </a>

@@ -31,3 +31,10 @@
 - **Modalidades**: Formación in-company adaptada a la casuística real de cada empresa, en formato online en directo (aula virtual) o presencial en toda España.
 - **Cumplimiento EU AI Act (Art. 4)**: Los programas de ChatGPT, Copilot 365 y alfabetización en IA ayudan a acreditar la capacitación obligatoria del personal exigida por el Reglamento Europeo de Inteligencia Artificial.
 - **Gestión administrativa**: Incluimos la tramitación integral ante FUNDAE a través de entidad organizadora e impartidora acreditada (Full Equipe S.L.).
+
+## Blog y Guías Técnicas (FUNDAE e IA)
+- [Índice del Blog FormAI](https://formai.es/blog/): Guías prácticas sobre crédito FUNDAE, cumplimiento del EU AI Act y formación en IA para empresas.
+- [Artículo 4 del EU AI Act y Formación Bonificada FUNDAE 2027](https://formai.es/blog/articulo-4-ai-act-formacion-ia-bonificable-fundae-2027/): Cómo cumplir la obligación de alfabetización en IA del Reglamento (UE) 2024/1689 financiando la capacitación con crédito FUNDAE.
+- [Crédito FUNDAE 2026: Guía para RRHH](https://formai.es/blog/guia-credito-fundae-2026-como-gastarlo/): Cómo calcular el crédito disponible, módulos económicos de 13 €/h y bonificación en Seguros Sociales.
+- [Cursos de Inteligencia Artificial Bonificables por FUNDAE](https://formai.es/blog/cursos-inteligencia-artificial-bonificables-fundae-2026/): Requisitos del RD 694/2017 para bonificar cursos de ChatGPT, Copilot y automatización.
+- [Aula Virtual vs Teleformación en FUNDAE](https://formai.es/blog/aula-virtual-vs-teleformacion-fundae-2026/): Comparativa de módulos (13 €/h vs 7,50 €/h), requisitos técnicos y logs de asistencia.

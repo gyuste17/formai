@@ -118,10 +118,10 @@ ${keywords ? `<meta name="keywords" content="${esc(keywords)}">` : ''}
 <script type="application/ld+json">${json(ld)}</script>
 </head><body${vars ? ` style="${vars}"` : ''}>
 <header class="top"><div class="w"><a href="/"><img src="/logos/formAI/1-removebg-preview-trimmed.webp" alt="FormAI" width="120" height="40"></a>
-<nav><a href="/cursos/">Cursos de IA</a><a href="/#calculadora">Calculadora FUNDAE</a><a href="/#contacto">Contacto</a></nav></div></header>`;
+<nav><a href="/cursos/">Cursos de IA</a><a href="/blog/">Blog</a><a href="/#calculadora">Calculadora FUNDAE</a><a href="/#contacto">Contacto</a></nav></div></header>`;
 
 const foot = `<footer><div class="w"><p>FormAI · Formación bonificada para empresas. Gestión FUNDAE a través de Full Equipe S.L., entidad organizadora homologada.</p>
-<p style="margin-top:8px"><a href="/">Inicio</a><a href="/cursos/">Cursos</a><a href="/aviso-legal.html">Aviso legal</a><a href="/politica-privacidad.html">Privacidad</a><a href="/politica-cookies.html">Cookies</a></p></div></footer></body></html>`;
+<p style="margin-top:8px"><a href="/">Inicio</a><a href="/cursos/">Cursos</a><a href="/blog/">Blog</a><a href="/aviso-legal.html">Aviso legal</a><a href="/politica-privacidad.html">Privacidad</a><a href="/politica-cookies.html">Cookies</a></p></div></footer></body></html>`;
 
 
 // Identidad visual por temática: colores propios, logo existente en /public/logos/herramientas o glifo genérico.

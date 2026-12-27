@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { 
   Calendar, Clock, ArrowLeft, Sparkles, 
-  HelpCircle, ChevronDown, ChevronUp, ExternalLink, ArrowRight, AlertTriangle, Building2
+  HelpCircle, ChevronDown, ChevronUp, ArrowRight
 } from 'lucide-react';
 import { blogPosts } from '../data/blogPosts';
 
@@ -222,200 +222,7 @@ export default function BlogPage({ initialSlug, onBackToHome, onNavigateToContac
             </p>
           </div>
 
-          <article className="blog-content-body" style={{ color: 'var(--text-primary)', lineHeight: 1.8, fontSize: '1.05rem' }}>
-            
-            {currentPost.slug === 'guia-credito-fundae-2026-como-gastarlo' && (
-              <div>
-                <h2>1. La realidad del crédito FUNDAE: Dinero de tu empresa que el Estado no devolverá</h2>
-                <p>
-                  Cada mes, tu empresa y tus empleados cotizan a la Seguridad Social en concepto de <strong>Formación Profesional</strong> (un 0,70% de la base de cotización por contingencias comunes: 0,60% a cargo de la empresa y 0,10% a cargo del trabajador).
-                </p>
-                <p>
-                  De esa cotización anual nace el <strong>Crédito de Formación Continua de FUNDAE</strong> (antigua Fundación Tripartita). Si al 31 de diciembre de 2026 no has ejecutado y comunicado tus acciones formativas a través de la <a href="https://www.fundae.es" target="_blank" rel="noopener noreferrer" className="external-source-link">Sede Electrónica de FUNDAE <ExternalLink size={13} style={{ verticalAlign: 'middle' }} /></a>, ese saldo desaparece de la cuenta de tu empresa y vuelve a las arcas estatales. <strong>No existe retroactividad ni devolución económica.</strong>
-                </p>
-
-                <div style={{
-                  backgroundColor: 'rgba(239, 68, 68, 0.08)',
-                  border: '1px solid rgba(239, 68, 68, 0.3)',
-                  borderRadius: '12px',
-                  padding: '18px 20px',
-                  margin: '28px 0',
-                  display: 'flex',
-                  gap: '12px',
-                  alignItems: 'flex-start'
-                }}>
-                  <AlertTriangle size={24} style={{ color: '#ef4444', flexShrink: 0, marginTop: '2px' }} />
-                  <div>
-                    <strong style={{ color: '#ef4444', display: 'block', marginBottom: '4px' }}>Alerta de Caducidad 2026:</strong>
-                    <span>El crédito caduca el 31 de diciembre de 2026. Las PYMES de menos de 50 empleados solo pueden acumularlo para el siguiente ejercicio si solicitaron formalmente la reserva en la plataforma antes del 30 de junio según el artículo 11 del <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2017-7763" target="_blank" rel="noopener noreferrer" className="external-source-link">Real Decreto 694/2017 <ExternalLink size={12} /></a>.</span>
-                  </div>
-                </div>
-
-                <h2>2. ¿Cuánto crédito tiene tu empresa en 2026?</h2>
-                <p>
-                  El crédito disponible depende de la cuota ingresada el año anterior y de la plantilla media según la <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-9733" target="_blank" rel="noopener noreferrer" className="external-source-link">Ley 30/2015 <ExternalLink size={13} /></a> y la normativa reguladora del <a href="https://www.sepe.es" target="_blank" rel="noopener noreferrer" className="external-source-link">SEPE <ExternalLink size={13} /></a>:
-                </p>
-
-                <div style={{ overflowX: 'auto', margin: '24px 0', borderRadius: '12px', border: '1px solid var(--border-color)' }}>
-                  <table style={{ width: '100%', borderCollapse: 'collapse', textAlign: 'left', fontSize: '0.95rem' }}>
-                    <thead>
-                      <tr style={{ backgroundColor: 'var(--bg-secondary)', borderBottom: '2px solid var(--border-color)' }}>
-                        <th style={{ padding: '14px 16px' }}>Plantilla de la Empresa</th>
-                        <th style={{ padding: '14px 16px' }}>% Bonificación Cuota</th>
-                        <th style={{ padding: '14px 16px' }}>Crédito Mínimo Garantizado</th>
-                        <th style={{ padding: '14px 16px' }}>Cofinanciación Privada</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      <tr style={{ borderBottom: '1px solid var(--border-color)' }}>
-                        <td style={{ padding: '12px 16px', fontWeight: '600' }}>1 a 5 empleados</td>
-                        <td style={{ padding: '12px 16px' }}>Asignación fija</td>
-                        <td style={{ padding: '12px 16px', color: 'var(--accent-primary)', fontWeight: '700' }}>420 €</td>
-                        <td style={{ padding: '12px 16px' }}>0% (Exentas)</td>
-                      </tr>
-                      <tr style={{ borderBottom: '1px solid var(--border-color)' }}>
-                        <td style={{ padding: '12px 16px', fontWeight: '600' }}>6 a 9 empleados</td>
-                        <td style={{ padding: '12px 16px' }}>100% de la cuota ingresada</td>
-                        <td style={{ padding: '12px 16px' }}>420 €</td>
-                        <td style={{ padding: '12px 16px' }}>0% (Exentas)</td>
-                      </tr>
-                      <tr style={{ borderBottom: '1px solid var(--border-color)' }}>
-                        <td style={{ padding: '12px 16px', fontWeight: '600' }}>10 a 49 empleados</td>
-                        <td style={{ padding: '12px 16px' }}>75% de la cuota ingresada</td>
-                        <td style={{ padding: '12px 16px' }}>Según cotización</td>
-                        <td style={{ padding: '12px 16px' }}>10%</td>
-                      </tr>
-                      <tr style={{ borderBottom: '1px solid var(--border-color)' }}>
-                        <td style={{ padding: '12px 16px', fontWeight: '600' }}>50 a 249 empleados</td>
-                        <td style={{ padding: '12px 16px' }}>60% de la cuota ingresada</td>
-                        <td style={{ padding: '12px 16px' }}>Según cotización</td>
-                        <td style={{ padding: '12px 16px' }}>20%</td>
-                      </tr>
-                    </tbody>
-                  </table>
-                </div>
-
-                <h2>3. Módulos Económicos Oficiales 2026</h2>
-                <p>
-                  En materias tecnológicas de <strong>Nivel Superior</strong> (como Inteligencia Artificial, ChatGPT, Microsoft Copilot, Power BI y Automatización), FUNDAE fija el módulo en <strong>13,00 € por hora y alumno en Aula Virtual</strong>, frente a los 7,50 €/h de la teleformación tradicional con vídeos grabados.
-                </p>
-
-                <div style={{ margin: '32px 0', borderRadius: '12px', overflow: 'hidden' }}>
-                  <img 
-                    src="/images/desk-3139127_1280.webp" 
-                    alt="Puesto de trabajo optimizado con Inteligencia Artificial" 
-                    style={{ width: '100%', height: '280px', objectFit: 'cover', display: 'block' }} 
-                  />
-                  <span style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginTop: '8px', textAlign: 'center' }}>
-                    Capacitación de equipos en herramientas de IA aplicada y análisis de datos en el entorno laboral
-                  </span>
-                </div>
-
-                <div style={{
-                  backgroundColor: 'var(--bg-secondary)',
-                  borderLeft: '4px solid #10b981',
-                  borderRadius: '0 12px 12px 0',
-                  padding: '22px',
-                  margin: '32px 0'
-                }}>
-                  <h3 style={{ margin: '0 0 12px 0', color: '#10b981', fontSize: '1.2rem', display: 'flex', alignItems: 'center', gap: '8px' }}>
-                    <Building2 size={20} />
-                    <span>Caso Práctico Real: PYME de 22 trabajadores</span>
-                  </h3>
-                  <ul style={{ margin: 0, paddingLeft: '20px', lineHeight: 1.8 }}>
-                    <li><strong>Crédito disponible anual:</strong> 2.600 €</li>
-                    <li><strong>Curso seleccionado:</strong> IA Generativa & Copilot en Aula Virtual (10 empleados, 20 horas en directo)</li>
-                    <li><strong>Cálculo oficial de bonificación:</strong> 10 alumnos × 20 horas × 13 €/h = <strong>2.600 € bonificables</strong></li>
-                    <li><strong>Coste neto final:</strong> <span style={{ color: '#10b981', fontWeight: '800' }}>0 €</span> (deducido en el RLC a través del <a href="https://www.seg-social.es" target="_blank" rel="noopener noreferrer" className="external-source-link">Sistema RED de la Seguridad Social <ExternalLink size={12} /></a>)</li>
-                  </ul>
-                </div>
-              </div>
-            )}
-
-            {currentPost.slug === 'cursos-inteligencia-artificial-bonificables-fundae-2026' && (
-              <div>
-                <h2>1. Marco Legal: La IA está 100% amparada por el RD 694/2017</h2>
-                <p>
-                  El artículo 4 del <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2017-7763" target="_blank" rel="noopener noreferrer" className="external-source-link">Real Decreto 694/2017 <ExternalLink size={13} /></a> establece expresamente que la formación bonificada debe orientarse a la <em>actualización de competencias profesionales, la transformación digital y la capacitación tecnológica de la plantilla</em>.
-                </p>
-                <p>
-                  Las formaciones en <strong>ChatGPT, Microsoft 365 Copilot, Power Automate y Análisis de Datos con IA</strong> cumplen al 100% con los criterios oficiales de <a href="https://www.fundae.es" target="_blank" rel="noopener noreferrer" className="external-source-link">FUNDAE <ExternalLink size={13} /></a> al aplicarse directamente a procesos laborales reales (redacción de informes, atención al cliente, automatización de tareas y análisis predictivo).
-                </p>
-
-                <div style={{ margin: '32px 0', borderRadius: '12px', overflow: 'hidden' }}>
-                  <img 
-                    src="/images/startup-594090_1280.webp" 
-                    alt="Equipo en sesión de formación en directo sobre Inteligencia Artificial" 
-                    style={{ width: '100%', height: '280px', objectFit: 'cover', display: 'block' }} 
-                  />
-                  <span style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginTop: '8px', textAlign: 'center' }}>
-                    Sesión interactiva en Aula Virtual sobre flujos de trabajo con Microsoft Copilot y ChatGPT
-                  </span>
-                </div>
-
-                <h2>2. Clasificación de Nivel Superior (13 €/h/participante)</h2>
-                <p>
-                  Al tratarse de competencias tecnológicas avanzadas, estos cursos acceden al módulo económico máximo de <strong>13,00 €/hora/alumno</strong> en modalidad Aula Virtual con formador en directo, frente al módulo básico general de 9,00 €/h.
-                </p>
-
-                <h2>3. Requisitos para la Aprobación del Expediente</h2>
-                <p>
-                  Para garantizar la validez legal ante el <a href="https://www.sepe.es" target="_blank" rel="noopener noreferrer" className="external-source-link">SEPE <ExternalLink size={13} /></a> y la Inspección de Trabajo, la acción formativa debe comunicarse con un mínimo de <strong>2 días naturales de antelación</strong>, contar con una guía didáctica estructurada y registrar la conexión activa de los participantes para acreditar al menos el <strong>75% de asistencia</strong>.
-                </p>
-              </div>
-            )}
-
-            {currentPost.slug === 'aula-virtual-vs-teleformacion-fundae-2026' && (
-              <div>
-                <h2>1. Comparativa Económica: 13 €/h vs 7,50 €/h</h2>
-                <p>
-                  Para FUNDAE, el <strong>Aula Virtual</strong> computa como formación presencial síncrona en tiempo real con módulo superior de <strong>13,00 €/hora/alumno</strong>, mientras que la <strong>Teleformación</strong> asíncrona (vídeos pregrabados en LMS) tiene un tope de <strong>7,50 €/hora/alumno</strong> según las directrices de la <a href="https://www.fundae.es" target="_blank" rel="noopener noreferrer" className="external-source-link">Guía Técnica de FUNDAE <ExternalLink size={13} /></a>.
-                </p>
-
-                <div style={{ margin: '32px 0', borderRadius: '12px', overflow: 'hidden' }}>
-                  <img 
-                    src="/images/laptops-593296_1280.webp" 
-                    alt="Comparativa tecnológica entre Aula Virtual y Teleformación" 
-                    style={{ width: '100%', height: '280px', objectFit: 'cover', display: 'block' }} 
-                  />
-                  <span style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginTop: '8px', textAlign: 'center' }}>
-                    Clases en directo mediante Teams o Zoom: mayor interacción y +73% de bonificación económica
-                  </span>
-                </div>
-
-                <h2>2. Requisitos Técnicos Obligatorios</h2>
-                <p>
-                  La plataforma utilizada (Microsoft Teams, Zoom, Google Meet) debe registrar los <strong>logs de conexión fehacientes</strong> (hora de entrada, salida y tiempo total acumulado) para justificar que cada alumno ha superado al menos el <strong>75% de asistencia mínima obligatoria</strong>.
-                </p>
-              </div>
-            )}
-
-            {currentPost.slug === 'copilot-chatgpt-departamento-administrativo-fundae' && (
-              <div>
-                <h2>1. El Retorno de Inversión (ROI) en Tareas Administrativas</h2>
-                <p>
-                  El personal administrativo invierte hasta el 45% de su jornada laboral en tareas manuales rutinarias. Con la capacitación adecuada en Copilot y ChatGPT, los equipos ahorran una media de <strong>4,2 horas semanales por persona</strong> en actas, conciliaciones, redacción de correos y tratamiento de datos en Excel.
-                </p>
-
-                <div style={{ margin: '32px 0', borderRadius: '12px', overflow: 'hidden' }}>
-                  <img 
-                    src="/images/entrepreneur-593371_1280.webp" 
-                    alt="Administrativo utilizando herramientas de IA para gestión documental" 
-                    style={{ width: '100%', height: '280px', objectFit: 'cover', display: 'block' }} 
-                  />
-                  <span style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginTop: '8px', textAlign: 'center' }}>
-                    Automatización de tareas rutinarias: redacción de informes y extracción inteligente de datos
-                  </span>
-                </div>
-
-                <h2>2. Formación 100% Bonificable a Coste Cero</h2>
-                <p>
-                  Un curso práctico de 16 horas en Aula Virtual para 8 personas absorbe 1.664 € de crédito de formación bonificada por la <a href="https://www.seg-social.es" target="_blank" rel="noopener noreferrer" className="external-source-link">Seguridad Social <ExternalLink size={13} /></a>, resultando a coste neto 0 € para la empresa.
-                </p>
-              </div>
-            )}
-
-          </article>
+          <article className="blog-content-body" style={{ color: 'var(--text-primary)', lineHeight: 1.8, fontSize: '1.05rem' }} dangerouslySetInnerHTML={{ __html: currentPost.contentHtml || '' }} />
 
           {currentPost.faqs && currentPost.faqs.length > 0 && (
             <section style={{ marginTop: '48px', paddingTop: '32px', borderTop: '1px solid var(--border-color)' }}>
@@ -549,7 +356,7 @@ export default function BlogPage({ initialSlug, onBackToHome, onNavigateToContac
                 🔐 Sesión Administrador Activa:
               </span>
               <span style={{ color: 'var(--text-secondary)' }}>
-                Viendo 1 artículo publicado y 3 borradores programados.
+                Viendo {blogPosts.filter(p => p.status === 'published').length} artículos publicados y {blogPosts.filter(p => p.status === 'draft').length} borradores.
               </span>
               <a 
                 href="#admin" 
@@ -694,6 +501,68 @@ export default function BlogPage({ initialSlug, onBackToHome, onNavigateToContac
         }
         .blog-content-body p {
           margin-bottom: 18px;
+        }
+        .blog-content-body ul {
+          padding-left: 22px;
+          margin-bottom: 18px;
+        }
+        .blog-content-body li {
+          margin-bottom: 8px;
+        }
+        .blog-content-body .table-wrap {
+          overflow-x: auto;
+          margin: 24px 0;
+          border-radius: 12px;
+          border: 1px solid var(--border-color);
+        }
+        .blog-content-body table {
+          width: 100%;
+          border-collapse: collapse;
+          text-align: left;
+          font-size: 0.95rem;
+        }
+        .blog-content-body th, .blog-content-body td {
+          padding: 12px 16px;
+          border-bottom: 1px solid var(--border-color);
+        }
+        .blog-content-body thead tr {
+          background-color: var(--bg-secondary);
+        }
+        .blog-content-body .alert-box {
+          background-color: rgba(239, 68, 68, 0.08);
+          border: 1px solid rgba(239, 68, 68, 0.3);
+          border-radius: 12px;
+          padding: 18px 20px;
+          margin: 28px 0;
+        }
+        .blog-content-body .case-box {
+          background-color: var(--bg-secondary);
+          border-left: 4px solid #10b981;
+          border-radius: 0 12px 12px 0;
+          padding: 22px;
+          margin: 32px 0;
+        }
+        .blog-content-body .case-box h3 {
+          color: #10b981;
+          margin: 0 0 12px 0;
+          font-size: 1.2rem;
+        }
+        .blog-content-body .article-figure {
+          margin: 32px 0;
+        }
+        .blog-content-body .article-figure img {
+          width: 100%;
+          height: 280px;
+          object-fit: cover;
+          border-radius: 12px;
+          display: block;
+        }
+        .blog-content-body .article-figure figcaption {
+          display: block;
+          font-size: 0.85rem;
+          color: var(--text-muted);
+          margin-top: 8px;
+          text-align: center;
         }
         .external-source-link {
           color: var(--accent-primary);
