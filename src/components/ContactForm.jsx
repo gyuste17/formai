@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { getAttribution, attributionNote } from '../utils/attribution';
 import { Mail, Phone, MapPin, Send, AlertCircle, CheckCircle } from 'lucide-react';
 
 export default function ContactForm({ preSelectedCourse, preSelectedCalculatorBudget, initialSubject, initialMessage }) {
@@ -64,13 +65,25 @@ export default function ContactForm({ preSelectedCourse, preSelectedCalculatorBu
       return;
     }
 
+    const entryPoint = preSelectedCalculatorBudget
+      ? 'calculadora-fundae'
+      : preSelectedCourse
+        ? `catalogo-curso:${preSelectedCourse.id || preSelectedCourse.title}`
+        : initialSubject
+          ? 'guia-ai-act'
+          : 'formulario-contacto';
+
     fetch('https://script.google.com/macros/s/AKfycbxkr3IiqKFK5IIRDc-keYnjNR_yqmtPIAfRN56I2QBNvU6vFfX-40Uv2PYjgNt1pDMm/exec', {
       method: 'POST',
       mode: 'no-cors',
       headers: {
         'Content-Type': 'application/json'
       },
-      body: JSON.stringify(formData)
+      body: JSON.stringify({
+        ...formData,
+        message: formData.message + attributionNote(entryPoint),
+        ...getAttribution(entryPoint)
+      })
     })
     .then(() => {
       setSubmitted(true);

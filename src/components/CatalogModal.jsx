@@ -1,3 +1,4 @@
+import { getAttribution, attributionNote } from '../utils/attribution';
 import React, { useState, useEffect } from 'react';
 import { X, Download, FileText, CheckCircle2, ShieldCheck, Sparkles, Building, Mail, User, Phone, ArrowRight } from 'lucide-react';
 
@@ -60,7 +61,8 @@ export default function CatalogModal({ isOpen, onClose }) {
       email: formData.email,
       phone: formData.phone || 'No especificado',
       subject: 'Descarga Catálogo Cursos 2026 (PDF)',
-      message: `Solicitud de descarga de catálogo 2026.\nEmpresa: ${formData.company}\nContacto: ${formData.name}\nEmail: ${formData.email}\nTeléfono: ${formData.phone || 'N/A'}`
+      message: `Solicitud de descarga de catálogo 2026.\nEmpresa: ${formData.company}\nContacto: ${formData.name}\nEmail: ${formData.email}\nTeléfono: ${formData.phone || 'N/A'}${attributionNote('catalogo-pdf')}`,
+      ...getAttribution('catalogo-pdf')
     };
 
     fetch('https://script.google.com/macros/s/AKfycbxkr3IiqKFK5IIRDc-keYnjNR_yqmtPIAfRN56I2QBNvU6vFfX-40Uv2PYjgNt1pDMm/exec', {

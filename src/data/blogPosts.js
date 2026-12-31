@@ -117,6 +117,10 @@ En FormAI hemos publicado una guía práctica para RRHH y Dirección sobre cómo
       {
         question: '¿Quién gestiona los trámites oficiales ante FUNDAE?',
         answer: 'FormAI diseña e imparte la formación con especialistas en activo, y la gestión y tramitación oficial ante FUNDAE se realiza a través de Full Equipe S.L., entidad organizadora e impartidora acreditada.'
+      },
+      {
+        question: 'Somos una pyme que solo usa ChatGPT y Copilot en administración y marketing: ¿tenemos que acreditar formación en IA y cómo se financia?',
+        answer: 'El Artículo 4 alcanza a los responsables del despliegue de sistemas de IA, no solo a quienes los desarrollan, así que usar estas herramientas en el trabajo entra en su ámbito. El texto exige medidas para garantizar un nivel suficiente de alfabetización en IA del personal, proporcionales al contexto. Una formación planificada y documentada puede bonificarse con el crédito FUNDAE si cumple los requisitos; consulta el texto oficial del Reglamento y valida el caso concreto con FormAI.'
       }
     ]
   },
@@ -246,6 +250,10 @@ En FormAI te decimos en menos de 24h cuánto saldo exacto tiene tu empresa y nos
       {
         question: '¿Los autónomos pueden bonificarse?',
         answer: 'Los autónomos sin asalariados no cotizan por formación profesional en Régimen General y no generan crédito. Sin embargo, los autónomos o administradores que tengan contratados trabajadores por cuenta ajena sí generan crédito para formar a toda su plantilla.'
+      },
+      {
+        question: 'Soy responsable de RRHH y no sé cuánto crédito FUNDAE tiene mi empresa ni cómo usarlo a tiempo: ¿por dónde empiezo?',
+        answer: 'Empieza averiguando el crédito disponible de tu empresa y qué formación necesita cada equipo. FormAI calcula gratuitamente el crédito con el simulador de la web o en una llamada breve, y Full Equipe S.L., entidad organizadora homologada, gestiona la tramitación. Cuanto antes se planifique el grupo, más margen hay para ajustar fechas y calendario.'
       }
     ]
   },
@@ -318,6 +326,10 @@ En FormAI gestionamos el 100% del trámite burocrático ante FUNDAE (a través d
       {
         question: '¿Qué requisitos debe cumplir un curso de IA para ser bonificable?',
         answer: 'Debe estar orientado a la aplicación laboral práctica, comunicarse con al menos 2 días de antelación en el aplicativo de FUNDAE y contar con una asistencia mínima del 75% por parte del alumno.'
+      },
+      {
+        question: '¿Puede mi empresa bonificar un curso de ChatGPT y Copilot para un grupo de personas de distintos departamentos?',
+        answer: 'Sí, siempre que la formación cumpla los requisitos del RD 694/2017 que detallamos en esta guía y se vincule a la actividad de la empresa. Lo habitual es diseñar ejercicios por área para que cada departamento practique con sus propias tareas dentro del mismo grupo.'
       }
     ]
   },
@@ -382,6 +394,10 @@ En FormAI gestionamos el 100% de la operativa técnica y administrativa para que
       {
         question: '¿Es válido Microsoft Teams o Zoom para impartir formación por Aula Virtual en FUNDAE?',
         answer: 'Sí, Microsoft Teams, Zoom y Google Meet son 100% válidas siempre que permitan interacción en tiempo real y generen registros descargables de asistencia y tiempos de conexión.'
+      },
+      {
+        question: 'Mi equipo está repartido en varias oficinas: ¿puede hacer el curso en aula virtual y que cuente para FUNDAE?',
+        answer: 'Sí, con aula virtual con formador en directo, plataforma válida y registro de asistencia, como se explica en esta guía. Todos los alumnos se conectan a la vez desde su oficina y los registros de conexión sirven de justificación.'
       }
     ]
   },
@@ -417,6 +433,10 @@ En FormAI diseñamos cursos prácticos con los documentos reales de tu empresa y
       {
         question: '¿Se puede bonificar un curso de Copilot y ChatGPT para administrativos al 100%?',
         answer: 'Sí, al estar catalogado como formación tecnológica de nivel superior, el curso en Aula Virtual se bonifica a 13 euros por hora y participante a través de los créditos anuales de formación de FUNDAE.'
+      },
+      {
+        question: '¿Cómo formar a mi departamento administrativo en Copilot y ChatGPT sin que suponga un coste directo para la empresa?',
+        answer: 'Si la empresa dispone de crédito FUNDAE suficiente, la formación se puede bonificar y el coste directo puede quedar cubierto. FormAI calcula tu crédito, propone el grupo y las horas, y Full Equipe S.L. tramita la bonificación.'
       }
     ]
   }
